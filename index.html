@@ -1,11 +1,136 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Darla Vanitha Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Darla Vanitha — Aspiring Software Developer Portfolio">
+  <title>Darla Vanitha | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hi, I'm Darla Vanitha</h1>
-    <h2>Aspiring Software Developer</h2>
-    <p>Welcome to my Portfolio Website!</p>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">DV<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>Darla <span>Vanitha</span></h1>
+        <h2>Aspiring Software Developer</h2>
+        <p class="hero-text">I enjoy building useful digital experiences and exploring how technology can solve real-world problems. I'm a final-year Computer Science student passionate about software development, Python, and AI/ML.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Let's connect</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/Vanithadarla" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/vanitha-darla-34b422359" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:darlavanitha7@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative developer illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>developer.py</span></div>
+          <div class="code-content">
+            <p><span class="code-purple">class</span> <span class="code-blue">Developer</span>:</p>
+            <p class="indent"><span class="code-purple">name</span> = <span class="code-green">"Darla Vanitha"</span></p>
+            <p class="indent"><span class="code-purple">skills</span> = [</p>
+            <p class="indent more"><span class="code-green">"Python"</span>, <span class="code-green">"SQL"</span>,</p>
+            <p class="indent more"><span class="code-green">"C"</span>, <span class="code-green">"MERN"</span>]</p>
+            <p class="indent"><span class="code-purple">passion</span> = <span class="code-green">"Building"</span></p>
+            <p class="indent"><span class="code-purple">curiosity</span> = <span class="code-orange">True</span></p>
+            <p class="cursor-line">▌</p>
+          </div>
+        </div>
+        <div class="float-chip chip-python">⌘ &nbsp; Python</div>
+        <div class="float-chip chip-ai">✦ &nbsp; AI / ML</div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little <span>about me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-main panel">
+          <p class="lead">I'm a Computer Science and Engineering student who loves learning, creating, and turning ideas into practical solutions.</p>
+          <p>My interests include full-stack development, Python, data science, and artificial intelligence. Through academic projects and internships, I've been building my technical foundation and learning how to develop applications that are useful and easy to use.</p>
+          <p>I consider myself a patient learner, a good listener, and someone who enjoys writing and working through challenges step by step.</p>
+        </div>
+        <div class="quick-facts">
+          <div class="fact panel"><span class="fact-icon">⌁</span><div><small>EDUCATION</small><strong>B.Tech – CSE</strong><span>Final Year</span></div></div>
+          <div class="fact panel"><span class="fact-icon">⌘</span><div><small>FOCUS</small><strong>Software & AI</strong><span>Development / ML</span></div></div>
+          <div class="fact panel"><span class="fact-icon">✧</span><div><small>BASED IN</small><strong>Andhra Pradesh, India</strong><span>Open to opportunities</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Technical <span>skills</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card panel"><div class="skill-symbol">⌨</div><h3>Programming</h3><div class="tags"><span>Python</span><span>C</span><span>SQL</span></div></article>
+        <article class="skill-card panel"><div class="skill-symbol">◈</div><h3>Web Development</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express.js</span></div></article>
+        <article class="skill-card panel"><div class="skill-symbol">⌬</div><h3>Data & AI</h3><div class="tags"><span>NumPy</span><span>Pandas</span><span>Data Preprocessing</span><span>ML Fundamentals</span></div></article>
+        <article class="skill-card panel"><div class="skill-symbol">▧</div><h3>Tools & Databases</h3><div class="tags"><span>MongoDB</span><span>MySQL</span><span>Git</span><span>REST APIs</span></div></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Featured <span>projects</span></h2><p class="section-subtitle">A selection of projects I've worked on and ideas I'm developing.</p></div>
+      <div class="projects-grid two-projects">
+        <article class="project-card panel">
+          <div class="project-visual visual-one"><span class="visual-icon">☁</span><span class="visual-label">PYTHON · FLASK · MYSQL</span></div>
+          <div class="project-body"><p class="project-type">WEB APPLICATION</p><h3>CloudCuisine</h3><p>A restaurant order management system built with Python Flask and MySQL, designed to support customer ordering and restaurant operations.</p><div class="tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>Bootstrap</span></div><div class="project-links"><span>Academic project</span></div></div>
+        </article>
+        <article class="project-card panel">
+          <div class="project-visual visual-two"><span class="visual-icon">🌾</span><span class="visual-label">FARMERS · TELUGU</span></div>
+          <div class="project-body"><p class="project-type">FARMER SUPPORT WEBSITE</p><h3>Rythu Mitra</h3><p>A Telugu “Farmer's Friend” website that helps farmers access agricultural information, mandi prices, direct-market features, and crop-related support through Crop Doctor.</p><div class="tags"><span>Mandi Prices</span><span>Direct Market</span><span>Crop Doctor</span><span>Telugu</span></div><div class="project-links"><span>Website project</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="experience">
+      <div class="section-heading"><p class="eyebrow">04 / LEARNING JOURNEY</p><h2>Internships & <span>certifications</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item panel"><div class="timeline-marker"></div><div><p class="timeline-date">2026</p><h3>AI & ML Internship · SmartBridge</h3><p>Worked with Python, NumPy, Pandas, data preprocessing, machine-learning fundamentals, and model-building concepts.</p></div></article>
+        <article class="timeline-item panel"><div class="timeline-marker"></div><div><p class="timeline-date">2026</p><h3>Application Developer – MERN Stack · SmartBridge</h3><p>Learned full-stack development concepts using MongoDB, Express.js, React.js, Node.js, REST APIs, CRUD operations, responsive UI, Git, and Agile practices.</p></div></article>
+        <article class="timeline-item panel"><div class="timeline-marker"></div><div><p class="timeline-date">CERTIFICATION</p><h3>Introduction to Industry 4.0 and Industrial Internet of Things · NPTEL</h3><p>Coursework covering Industry 4.0 and Industrial Internet of Things fundamentals.</p></div></article>
+        <article class="timeline-item panel"><div class="timeline-marker"></div><div><p class="timeline-date">CERTIFICATION</p><h3>Python for Data Science · Intellipaat</h3><p>Learning foundations of Python for data science.</p></div></article>
+        <article class="timeline-item panel"><div class="timeline-marker"></div><div><p class="timeline-date">CERTIFICATION</p><h3>Free AWS Certification Course · Intellipaat</h3><p>Introductory learning in AWS cloud concepts.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="education">
+      <div class="section-heading"><p class="eyebrow">05 / ACADEMIC BACKGROUND</p><h2>My <span>education</span></h2></div>
+      <div class="education-grid">
+        <article class="education-card panel"><p class="timeline-date">2023 – PRESENT</p><h3>B.Tech – Computer Science and Engineering</h3><p>Seshadri Rao Gudlavalleru Engineering College (SRGEC), Gudlavalleru</p><div class="education-meta"><span>Final Year</span><span>CGPA: 7.89</span></div></article>
+        <article class="education-card panel"><p class="timeline-date">2021 – 2023</p><h3>Intermediate – MPC</h3><p>A.P.S.W.R (G) / A.P.S.W.R (Jr) College, Peddapavani</p><div class="education-meta"><span>94.3%</span></div></article>
+        <article class="education-card panel"><p class="timeline-date">2021</p><h3>Secondary School</h3><p>A.P.S.W.R (G) School, Peddapavani</p><div class="education-meta"><span>585 / 600</span></div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel panel">
+        <p class="eyebrow">06 / GET IN TOUCH</p><h2>Let's build something <span>meaningful.</span></h2>
+        <p>I'm interested in entry-level opportunities, internships, and collaborations where I can learn, contribute, and grow.</p>
+        <a class="button primary" href="mailto:darlavanitha7@gmail.com">Send me an email ↗</a>
+        <div class="contact-links"><a href="https://github.com/Vanithadarla" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/vanitha-darla-34b422359" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">DV<span>.</span></a><p>Designed & built by Darla Vanitha · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
